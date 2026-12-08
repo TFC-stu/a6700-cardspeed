@@ -1,0 +1,8 @@
+{
+  "name": "cardspeed",
+  "description": "SD card speed-limit bypass for Sony ILCE-6700 (FW 2.00): patches the single libmpr.so media-transfer-rate gatekeeper (20-byte entry) in RAM so XAVC S-I All-Intra and other high-rate formats record on V30-class cards. Volatile-only: power cycle or module removal fully restores stock behavior.",
+  "version": "1.0.0",
+  "abi": 2,
+  "devices": ["a6700"],
+  "modules": ["pilot_cardspeed.so"]
+}
